@@ -47,6 +47,8 @@ def fetch_page(url):
     
 import datetime
 
+import utils.transport
+import utils.session
 def send_email(smtp, from_addr, to_addr, subject, body):
     date = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
 
